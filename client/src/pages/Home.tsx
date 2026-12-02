@@ -153,11 +153,11 @@ export default function Home() {
         </nav>
       </header>
       <div className="container mx-auto py-8 lg:py-12">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[15rem_minmax(0,1fr)]">
 
           {/* Left Sidebar - Compact */}
-          <aside className="lg:col-span-3 space-y-4">
-            <div className="size-44 max-w-full lg:size-48 overflow-hidden border border-border shadow-sm">
+          <aside className="space-y-4">
+            <div className="aspect-square w-56 max-w-full overflow-hidden lg:w-60 border border-border shadow-sm">
               <img
                 src="/images/leisang-photo-v2.png"
                 alt={profile.name}
@@ -198,7 +198,7 @@ export default function Home() {
           </aside>
 
           {/* Right Content Area - Compact */}
-          <main className="lg:col-span-9 space-y-8">
+          <main className="min-w-0 space-y-8">
 
             {/* About Section */}
             <section id="about" className="scroll-mt-4 sm:scroll-mt-16 space-y-2">

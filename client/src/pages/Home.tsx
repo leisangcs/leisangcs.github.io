@@ -4,6 +4,12 @@ import { ExternalLink, Mail, MapPin } from "lucide-react";
 import { useMemo } from "react";
 
 const CUTOFF_YEAR = 2024;
+const sections = [
+  { id: "about", label: "About" },
+  { id: "research-interests", label: "Research Interests" },
+  { id: "funding", label: "Funding" },
+  { id: "publications", label: "Publications" },
+];
 
 export default function Home() {
   // Group publications by year
@@ -125,12 +131,25 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-background text-foreground font-sans text-[15px] leading-snug">
+      <header className="border-b border-border bg-background sm:sticky sm:top-0 sm:z-20">
+        <nav aria-label="Page sections" className="container flex flex-wrap items-center gap-x-4 sm:gap-x-7">
+          {sections.map(({ id, label }) => (
+            <a
+              key={id}
+              href={`#${id}`}
+              className="inline-flex min-h-11 items-center whitespace-nowrap text-sm font-medium text-foreground/80 hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2"
+            >
+              {label}
+            </a>
+          ))}
+        </nav>
+      </header>
       <div className="container mx-auto py-8 lg:py-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
 
           {/* Left Sidebar - Compact */}
           <aside className="lg:col-span-3 space-y-4">
-            <div className="w-40 h-40 overflow-hidden border border-border shadow-sm">
+            <div className="size-44 max-w-full lg:size-48 overflow-hidden border border-border shadow-sm">
               <img
                 src="/images/leisang-photo-v2.png"
                 alt={profile.name}
@@ -174,7 +193,7 @@ export default function Home() {
           <main className="lg:col-span-9 space-y-8">
 
             {/* About Section */}
-            <section className="space-y-2">
+            <section id="about" className="scroll-mt-4 sm:scroll-mt-16 space-y-2">
               <h2 className="text-lg font-bold border-b border-border pb-1 mb-3 uppercase tracking-wide">About</h2>
               <p className="text-justify text-foreground/90 whitespace-pre-line">
                 {profile.bio}
@@ -182,7 +201,7 @@ export default function Home() {
             </section>
 
             {/* Research Interests */}
-            <section className="space-y-2">
+            <section id="research-interests" className="scroll-mt-4 sm:scroll-mt-16 space-y-2">
               <h2 className="text-lg font-bold border-b border-border pb-1 mb-3 uppercase tracking-wide">Research Interests</h2>
               <div className="flex flex-wrap gap-2">
                 {profile.researchInterests.map((interest, i) => (
@@ -193,7 +212,7 @@ export default function Home() {
               </div>
             </section>
 
-            <section id="funding" aria-labelledby="funding-heading" className="space-y-2">
+            <section id="funding" aria-labelledby="funding-heading" className="scroll-mt-4 space-y-2 sm:scroll-mt-16">
               <h2 id="funding-heading" className="text-lg font-bold border-b border-border pb-1 mb-3 uppercase tracking-wide">Funding</h2>
               <ol lang="zh-CN" className="list-decimal space-y-2 pl-6 text-foreground/90">
                 <li>国家自然科学基金面上项目，面向跨域流行度偏差的公平推荐方法研究（62676004），2027.01—2030.12，主持</li>
@@ -205,7 +224,7 @@ export default function Home() {
             </section>
 
             {/* Publications */}
-            <section className="space-y-4">
+            <section id="publications" className="scroll-mt-4 sm:scroll-mt-16 space-y-4">
               <h2 className="text-lg font-bold border-b border-border pb-1 mb-3 uppercase tracking-wide">Publications</h2>
 
               <div className="space-y-6">

@@ -4,6 +4,14 @@ import { ExternalLink, Mail, MapPin } from "lucide-react";
 import { useMemo } from "react";
 
 const CUTOFF_YEAR = 2024;
+const fundingProjects = [
+  "国家自然科学基金面上项目，面向跨域流行度偏差的公平推荐方法研究（62676004），2027.01—2030.12，主持",
+  "国家自然科学基金青年项目，面向多源异构图推荐的鲁棒性增强方法研究（62206002），2022.01—2025.12，主持",
+  "安徽省自然科学基金，基于异构图神经网络学习的鲁棒性推荐方法研究（2208085QF195），2022-2023，主持",
+  "教育部产学合作协同育人项目，大数据人才培养和实践基地建设项目，主持",
+  "澳大利亚ARC Linkage Projects，Knowledge Discovery and Recommendation of Multimedia Data in Healthcare（LP210100129），参与",
+];
+
 const sections = [
   { id: "about", label: "About" },
   { id: "research-interests", label: "Research Interests" },
@@ -214,12 +222,13 @@ export default function Home() {
 
             <section id="funding" aria-labelledby="funding-heading" className="scroll-mt-4 space-y-2 sm:scroll-mt-16">
               <h2 id="funding-heading" className="text-lg font-bold border-b border-border pb-1 mb-3 uppercase tracking-wide">Funding</h2>
-              <ol lang="zh-CN" className="list-decimal space-y-2 pl-6 text-foreground/90">
-                <li>国家自然科学基金面上项目，面向跨域流行度偏差的公平推荐方法研究（62676004），2027.01—2030.12，主持</li>
-                <li>国家自然科学基金青年项目，面向多源异构图推荐的鲁棒性增强方法研究（62206002），主持</li>
-                <li>安徽省自然科学基金，基于异构图神经网络学习的鲁棒性推荐方法研究（2208085QF195），主持</li>
-                <li>教育部产学合作协同育人项目，大数据人才培养和实践基地建设项目，主持</li>
-                <li>澳大利亚 ARC Linkage Projects，Knowledge Discovery and Recommendation of Multimedia Data in Healthcare（LP210100129），参与</li>
+              <ol lang="zh-CN" role="list" className="list-none space-y-2 font-bold text-foreground/90">
+                {fundingProjects.map((project, index) => (
+                  <li key={project} className="flex items-baseline gap-2">
+                    <span aria-hidden="true" className="shrink-0 tabular-nums">({index + 1})</span>
+                    <span>{project}</span>
+                  </li>
+                ))}
               </ol>
             </section>
 

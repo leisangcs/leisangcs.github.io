@@ -157,11 +157,13 @@ export default function Home() {
 
           {/* Left Sidebar - Compact */}
           <aside className="space-y-4">
-            <div className="aspect-square w-56 max-w-full overflow-hidden lg:w-60 border border-border shadow-sm">
+            <div className="w-56 max-w-full border border-border shadow-sm lg:w-60">
               <img
                 src={profile.avatar}
                 alt={profile.name}
-                className="w-full h-full object-cover object-top"
+                width={768}
+                height={1024}
+                className="block h-auto w-full object-contain"
               />
             </div>
 

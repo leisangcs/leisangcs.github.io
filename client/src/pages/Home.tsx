@@ -159,9 +159,9 @@ export default function Home() {
           <aside className="space-y-4">
             <div className="aspect-square w-56 max-w-full overflow-hidden lg:w-60 border border-border shadow-sm">
               <img
-                src="/images/leisang-photo-v2.png"
+                src={profile.avatar}
                 alt={profile.name}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-top"
               />
             </div>
 

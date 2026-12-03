@@ -187,12 +187,18 @@ export default function Home() {
                   {profile.email}
                 </a>
               </div>
-              <div className="flex items-center gap-2">
-                <ExternalLink className="w-4 h-4 shrink-0" />
-                <a href={profile.social?.googleScholar} target="_blank" rel="noreferrer">
-                  Google Scholar
-                </a>
-              </div>
+              {[
+                { label: "Google Scholar", href: profile.social?.googleScholar },
+                { label: "DBLP", href: profile.social?.dblp },
+                { label: "ORCID", href: profile.social?.orcid },
+              ].map(({ label, href }) => href && (
+                <div key={label} className="flex items-center gap-2">
+                  <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  <a href={href} target="_blank" rel="noreferrer">
+                    {label}
+                  </a>
+                </div>
+              ))}
             </div>
           </aside>
 

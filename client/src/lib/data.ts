@@ -21,6 +21,8 @@ export interface Profile {
   email: string;
   social?: {
     googleScholar?: string;
+    dblp?: string;
+    orcid?: string;
     github?: string;
   };
   location: string;
@@ -40,6 +42,8 @@ export const profile: Profile = {
   email: "sanglei # ahu.edu.cn",
   social: {
     googleScholar: "https://scholar.google.com/citations?user=WkbOdHQAAAAJ&hl=en",
+    dblp: "https://dblp.dagstuhl.de/pid/194/4619-1.html",
+    orcid: "https://orcid.org/0009-0007-1480-6522",
     github: "https://github.com/leisangcs",
   },
   location: "Hefei, China",

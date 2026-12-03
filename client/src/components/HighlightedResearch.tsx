@@ -20,7 +20,7 @@ export default function HighlightedResearch() {
             <div className="grid items-start gap-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
               <a href={highlight.figure} target="_blank" rel="noreferrer"
                 aria-label={`Open the full-size framework diagram for ${paper.title}`}
-                className="block cursor-zoom-in border border-border bg-white p-2 sm:self-center">
+                className="block cursor-zoom-in border border-border bg-white p-2 shadow-md sm:self-center">
                 <img src={highlight.figure} alt={highlight.figureAlt} width={highlight.width}
                   height={highlight.height} loading="lazy" className="block h-auto w-full" />
               </a>

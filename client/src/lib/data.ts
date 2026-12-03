@@ -11,6 +11,16 @@ export interface Publication {
   pdfUrl?: string;
   officialUrl?: string;
   codeUrl?: string;
+  highlight?: {
+    order: number;
+    topic: string;
+    venue: string;
+    figure: string;
+    width: number;
+    height: number;
+    figureAlt: string;
+    points: [string, string];
+  };
 }
 
 export interface Profile {
@@ -79,6 +89,19 @@ export const publications: Publication[] = [
     pdfUrl: "/papers/PACL-CDR_Popularity-Adaptive_Contrastive_Learning_for_Cross-Domain_Recommendation.pdf",
     officialUrl: "https://doi.org/10.1109/TKDE.2026.3740311",
     codeUrl: "https://github.com/Alpacanm/PACL-CDR",
+    highlight: {
+      order: 1,
+      topic: "Popularity bias in cross-domain recommendation",
+      venue: "IEEE TKDE",
+      figure: "/images/research/pacl-cdr.webp",
+      width: 1708,
+      height: 808,
+      figureAlt: "PACL-CDR aligns popular and long-tail item representations and shares user intent prototypes across domains.",
+      points: [
+        "PACL-CDR aligns representations of popular and rarely selected items. Shared intent prototypes let it transfer preferences even for users who appear in only one domain.",
+        "Across four Amazon domain pairs, PACL-CDR achieved the highest mean score in 15 of 16 comparisons using HR@10 and NDCG@10.",
+      ],
+    },
   },
   {
     id: "lu-bgaflow-2026",
@@ -211,13 +234,27 @@ export const publications: Publication[] = [
   {
     id: "sang-intent-guided-2025",
     title: "Intent-Guided Heterogeneous Graph Contrastive Learning for Recommendation",
-    authors: ["Lei Sang", "Yu Wang", "Yi Zhang", "Yiwen Zhang", "Xindong Wu"],
+    authors: ["Lei Sang", "Yu Wang", "Yi Zhang", "Yiwen Zhang*", "Xindong Wu"],
     venue: "IEEE Transactions on Knowledge and Data Engineering",
     year: 2025,
     tags: ["Recommendation", "Graph Learning", "TKDE"],
   
     pdfUrl: "/papers/Intent-Guided_Heterogeneous_Graph_Contrastive_Learning_for_Recommendation.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/10857594/",
+    codeUrl: "https://github.com/wangyu0627/IHGCL",
+    highlight: {
+      order: 3,
+      topic: "Intent modeling on heterogeneous graphs",
+      venue: "IEEE TKDE",
+      figure: "/images/research/intent-graph.webp",
+      width: 1742,
+      height: 557,
+      figureAlt: "IHGCL extracts meta-path subgraphs, contrasts intent and interaction representations, and filters noise with a bottlenecked autoencoder.",
+      points: [
+        "IHGCL uses typed paths in a heterogeneous graph to distinguish the reasons behind user–item interactions. It contrasts intents with one another and with observed interactions, while a masked autoencoder filters out noise.",
+        "Across six datasets, IHGCL improved Recall@20 by 1.47% to 3.47% relative to the strongest baseline on each dataset.",
+      ],
+    },
   },
   {
     id: "sang-adagin:-2025",
@@ -251,6 +288,20 @@ export const publications: Publication[] = [
   
     pdfUrl: "/papers/Intent_Representation_Learning_with_Large_Language_Model_for_Recommendation.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3726302.3730011",
+    codeUrl: "https://github.com/wangyu0627/IRLLRec",
+    highlight: {
+      order: 2,
+      topic: "Learning intent from language and interactions",
+      venue: "ACM SIGIR",
+      figure: "/images/research/intent-llm.webp",
+      width: 1698,
+      height: 512,
+      figureAlt: "IRLLRec aligns intent inferred from text by a language model with intent learned from the user–item graph.",
+      points: [
+        "IRLLRec uses a language model to infer user and item intents from reviews and item descriptions. It aligns these textual representations with intents learned from the interaction graph.",
+        "The authors tested five recommender backbones on Amazon Books, Yelp, and Amazon Movies. On Amazon Movies with LightGCN, IRLLRec reached 0.1032 NDCG@20, compared with 0.0921 for RLMRec-Gen.",
+      ],
+    },
   },
   {
     id: "zhang-unveiling-2025",

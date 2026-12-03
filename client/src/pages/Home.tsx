@@ -1,3 +1,4 @@
+import HighlightedResearch from "@/components/HighlightedResearch";
 import { Badge } from "@/components/ui/badge";
 import { profile, publications } from "@/lib/data";
 import { ExternalLink, Mail, MapPin } from "lucide-react";
@@ -16,6 +17,7 @@ const sections = [
   { id: "about", label: "About" },
   { id: "research-interests", label: "Research Interests" },
   { id: "funding", label: "Funding" },
+  { id: "highlighted-research", label: "Highlighted Research" },
   { id: "publications", label: "Publications" },
 ];
 
@@ -261,6 +263,8 @@ export default function Home() {
                 ))}
               </ol>
             </section>
+
+            <HighlightedResearch />
 
             {/* Publications */}
             <section id="publications" className="scroll-mt-4 sm:scroll-mt-16 space-y-4">

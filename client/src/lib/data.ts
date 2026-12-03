@@ -243,7 +243,7 @@ export const publications: Publication[] = [
     officialUrl: "https://ieeexplore.ieee.org/document/10857594/",
     codeUrl: "https://github.com/wangyu0627/IHGCL",
     highlight: {
-      order: 3,
+      order: 5,
       topic: "Intent modeling on heterogeneous graphs",
       venue: "IEEE TKDE",
       figure: "/images/research/intent-graph.webp",
@@ -268,7 +268,7 @@ export const publications: Publication[] = [
     officialUrl: "https://dl.acm.org/doi/10.1145/3681785",
     codeUrl: "https://github.com/salmon1802/AdaGIN",
     highlight: {
-      order: 5,
+      order: 3,
       topic: "Feature interactions for click-through rate prediction",
       venue: "ACM TOIS",
       figure: "/images/research/adagin.webp",

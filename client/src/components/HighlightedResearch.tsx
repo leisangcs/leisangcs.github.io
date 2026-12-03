@@ -35,7 +35,9 @@ export default function HighlightedResearch() {
                       <span className={author.replace(/\*$/, "") === "Lei Sang" ? "font-semibold text-foreground" : undefined}>
                         {author.replace(/\*$/, "")}
                       </span>
-                      {author.endsWith("*") && <sup title="Corresponding author">*</sup>}
+                      {author.endsWith("*") && author !== "Yiwen Zhang*" && (
+                        <sup title="Corresponding author">*</sup>
+                      )}
                     </span>
                   ))}
                 </p>

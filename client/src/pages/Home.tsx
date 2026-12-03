@@ -206,7 +206,13 @@ export default function Home() {
             <section id="about" className="scroll-mt-4 sm:scroll-mt-16 space-y-2">
               <h2 className="text-lg font-bold border-b border-border pb-1 mb-3 uppercase tracking-wide">About</h2>
               <p className="text-justify text-foreground/90 whitespace-pre-line">
-                {profile.bio}
+                {profile.bio.map((part, index) =>
+                  typeof part === "string" ? part : (
+                    <a key={index} href={part.href} className="text-primary underline underline-offset-2">
+                      {part.text}
+                    </a>
+                  )
+                )}
               </p>
             </section>
 

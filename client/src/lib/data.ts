@@ -24,10 +24,13 @@ export interface Profile {
     github?: string;
   };
   location: string;
-  bio: string;
+  bio: Array<string | { text: string; href: string }>;
   avatar: string;
   researchInterests: string[];
 }
+
+const minXuHomepage = "https://profiles.uts.edu.au/Min.Xu";
+const xindongWuHomepage = "https://xwu.zhonghuapu.com/";
 
 export const profile: Profile = {
   name: "Lei Sang",
@@ -40,7 +43,18 @@ export const profile: Profile = {
     github: "https://github.com/leisangcs",
   },
   location: "Hefei, China",
-  bio: "Lei Sang earned doctoral degrees from the University of Technology Sydney and Hefei University of Technology in 2021. His research focuses on data mining, recommender systems, and graph data analysis. He has led three research projects as principal investigator. The National Natural Science Foundation of China funded two of them, one through its General Program and one through its Young Scientists Fund. The Natural Science Foundation of Anhui Province funded the third. He has also contributed to several funded research projects in China and abroad. In recent years, he has published more than 20 papers in international journals and at conferences, including IEEE TKDE, ACM TOIS, SIGIR, KDD, and WWW. He has reviewed papers for IEEE TKDE, ACM TOIS, TMM, TNNLS, KDD, and AAAI. He serves on the Technical Committee on Social Media Processing of the Chinese Information Processing Society of China. As a core team member, he worked on health information recommendation for INTERACT Technology in Australia and contributed to recommendation algorithm research and system development for the Zhuanzhi platform (www.zhuanzhi.ai). He received an award at the 14th Chunhui Cup Innovation and Entrepreneurship Competition for Chinese Overseas Students for his work on the project “Intelligent Analysis and Recommendation of Online Educational Videos.” He and Professor Yiwen Zhang co-advised DISCO.AHU, the Anhui University team that placed second worldwide in the Multimodal CTR Prediction Challenge at the WWW 2025 EReL@MIR Workshop.\n\n2021年博士毕业于悉尼科技大学和合肥工业大学，获得双博士学位。长期从事数据挖掘、推荐系统、图数据分析等方向的研究。近年来在国际期刊和会议发表多篇论文，主持国家自然科学基金面上项目1项、青年基金项目1项和安徽省自然科学基金项目1项，并参加多项国内外基金项目。近年来在国际高水平期刊和会议（如 IEEE TKDE、ACM TOIS、SIGIR、KDD、WWW 等）发表论文20余篇，并担任 IEEE TKDE、ACM TOIS、TMM、TNNLS、KDD、AAAI 等期刊或会议的审稿人。担任中国中文信息学会社会媒体处理专业委员会委员。作为骨干成员，参与澳大利亚 INTERACT Technology 公司的医疗健康资讯推荐工作，以及专知平台（www.zhuanzhi.ai）的推荐算法研究及系统开发工作。曾凭《在线教育视频智能分析与推荐系统》获第十四届“春晖杯”中国留学人员创新创业大赛奖。与张以文教授共同指导的安徽大学 DISCO.AHU 团队在 WWW 2025 多模态信息检索挑战赛中获多模态点击率预测赛道全球第二名。",
+  bio: [
+    "Lei Sang earned doctoral degrees from the University of Technology Sydney and Hefei University of Technology in 2021, under the supervision of Professors ",
+    { text: "Min Xu", href: minXuHomepage },
+    " and ",
+    { text: "Xindong Wu", href: xindongWuHomepage },
+    ", respectively. His research focuses on data mining, recommender systems, and graph data analysis. He has led three research projects as principal investigator. The National Natural Science Foundation of China funded two of them, one through its General Program and one through its Young Scientists Fund. The Natural Science Foundation of Anhui Province funded the third. He has also contributed to several funded research projects in China and abroad. In recent years, he has published more than 20 papers in international journals and at conferences, including IEEE TKDE, ACM TOIS, SIGIR, KDD, and WWW. He has reviewed papers for IEEE TKDE, ACM TOIS, TMM, TNNLS, KDD, and AAAI. He serves on the Technical Committee on Social Media Processing of the Chinese Information Processing Society of China. As a core team member, he worked on health information recommendation for INTERACT Technology in Australia and contributed to recommendation algorithm research and system development for the Zhuanzhi platform (www.zhuanzhi.ai). He received an award at the 14th Chunhui Cup Innovation and Entrepreneurship Competition for Chinese Overseas Students for his work on the project “Intelligent Analysis and Recommendation of Online Educational Videos.” He and Professor Yiwen Zhang co-advised DISCO.AHU, the Anhui University team that placed second worldwide in the Multimodal CTR Prediction Challenge at the WWW 2025 EReL@MIR Workshop.",
+    "\n\n2021年博士毕业于悉尼科技大学和合肥工业大学，获得双博士学位，分别师从",
+    { text: "Min Xu", href: minXuHomepage },
+    "教授和",
+    { text: "吴信东", href: xindongWuHomepage },
+    "教授。长期从事数据挖掘、推荐系统、图数据分析等方向的研究。近年来在国际期刊和会议发表多篇论文，主持国家自然科学基金面上项目1项、青年基金项目1项和安徽省自然科学基金项目1项，并参加多项国内外基金项目。近年来在国际高水平期刊和会议（如 IEEE TKDE、ACM TOIS、SIGIR、KDD、WWW 等）发表论文20余篇，并担任 IEEE TKDE、ACM TOIS、TMM、TNNLS、KDD、AAAI 等期刊或会议的审稿人。担任中国中文信息学会社会媒体处理专业委员会委员。作为骨干成员，参与澳大利亚 INTERACT Technology 公司的医疗健康资讯推荐工作，以及专知平台（www.zhuanzhi.ai）的推荐算法研究及系统开发工作。曾凭《在线教育视频智能分析与推荐系统》获第十四届“春晖杯”中国留学人员创新创业大赛奖。与张以文教授共同指导的安徽大学 DISCO.AHU 团队在 WWW 2025 多模态信息检索挑战赛中获多模态点击率预测赛道全球第二名。",
+  ],
   avatar: "/images/lei-sang-portrait-2fb25a2b.webp",
   researchInterests: [
     "Data Mining",

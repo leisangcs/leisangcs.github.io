@@ -266,6 +266,10 @@ export default function Home() {
               </div>
             </section>
 
+            <p id="opening-position" lang="en" className="leading-relaxed text-red-700 dark:text-red-400">
+              <strong>【Opening Position】</strong>I am looking forward Ph.D. students for <em>LLM-based recommendation</em>. I am looking forward self-motivated students to join us. If you are interested in my research, feel free to contact me.
+            </p>
+
             {/* Footer */}
             <footer className="pt-8 pb-4 border-t border-border mt-12 text-xs text-muted-foreground text-center">
               <p>© {new Date().getFullYear()} {profile.name}. Last updated: {new Date().toLocaleDateString()}.</p>

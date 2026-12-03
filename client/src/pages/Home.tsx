@@ -216,6 +216,10 @@ export default function Home() {
               </p>
             </section>
 
+            <p id="opening-position" lang="en" className="scroll-mt-4 sm:scroll-mt-16 leading-relaxed text-red-700 dark:text-red-400">
+              <strong>【Opening Position】</strong>I am looking forward Ph.D. students for <em>LLM-based recommendation</em>. I am looking forward self-motivated students to join us. If you are interested in my research, feel free to contact me.
+            </p>
+
             {/* Research Interests */}
             <section id="research-interests" className="scroll-mt-4 sm:scroll-mt-16 space-y-2">
               <h2 className="text-lg font-bold border-b border-border pb-1 mb-3 uppercase tracking-wide">Research Interests</h2>
@@ -271,10 +275,6 @@ export default function Home() {
                 )}
               </div>
             </section>
-
-            <p id="opening-position" lang="en" className="leading-relaxed text-red-700 dark:text-red-400">
-              <strong>【Opening Position】</strong>I am looking forward Ph.D. students for <em>LLM-based recommendation</em>. I am looking forward self-motivated students to join us. If you are interested in my research, feel free to contact me.
-            </p>
 
             {/* Footer */}
             <footer className="pt-8 pb-4 border-t border-border mt-12 text-xs text-muted-foreground text-center">

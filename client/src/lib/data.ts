@@ -259,13 +259,27 @@ export const publications: Publication[] = [
   {
     id: "sang-adagin:-2025",
     title: "AdaGIN: Adaptive Graph Interaction Network for Click-Through Rate Prediction",
-    authors: ["Lei Sang", "Honghao Li", "Yiwen Zhang", "Yi Zhang", "Yun Yang"],
+    authors: ["Lei Sang", "Honghao Li", "Yiwen Zhang*", "Yi Zhang", "Yun Yang"],
     venue: "ACM Transactions on Information Systems",
     year: 2025,
     tags: ["Graph Learning", "TOIS", "CTR Prediction"],
   
     pdfUrl: "/papers/AdaGIN_Adaptive_Graph_Interaction_Network_for_Click-Through_Rate_Prediction.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3681785",
+    codeUrl: "https://github.com/salmon1802/AdaGIN",
+    highlight: {
+      order: 5,
+      topic: "Feature interactions for click-through rate prediction",
+      venue: "ACM TOIS",
+      figure: "/images/research/adagin.webp",
+      width: 1815,
+      height: 573,
+      figureAlt: "AdaGIN selects and weights feature interactions on a graph and combines representations from several semantic spaces.",
+      points: [
+        "AdaGIN learns which feature fields to connect at each interaction order and how much weight to give each connection. It combines the resulting signals across multiple semantic spaces to predict clicks.",
+        "AdaGIN achieved the highest AUC and lowest log loss among the models evaluated on Avazu, Criteo, Frappe, and MovieLens-1M. On MovieLens-1M, its AUC was 0.906346.",
+      ],
+    },
   },
    {
     id: "li-revisiting-2025",
@@ -349,13 +363,27 @@ export const publications: Publication[] = [
   {
     id: "sang-bottlenecked-2025",
     title: "Bottlenecked Heterogeneous Graph Contrastive Learning for Robust Recommendation",
-    authors: ["Lei Sang", "Maohao Huang", "Yu Wang", "Yiwen Zhang", "Xindong Wu"],
+    authors: ["Lei Sang", "Maohao Huang", "Yu Wang", "Yiwen Zhang*", "Xindong Wu"],
     venue: "ACM Transactions on Information Systems",
     year: 2025,
     tags: ["Security/Robustness", "Recommendation", "Graph Learning", "TOIS"],
   
     pdfUrl: "/papers/Bottlenecked_Heterogeneous_Graph_Contrastive_Learning_for_Robust_Recommendation.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3750725",
+    codeUrl: "https://github.com/DuellingSword/BHGCL",
+    highlight: {
+      order: 4,
+      topic: "Robust recommendation on noisy heterogeneous graphs",
+      venue: "ACM TOIS",
+      figure: "/images/research/bhgcl.webp",
+      width: 1779,
+      height: 765,
+      figureAlt: "BHGCL aligns representations from user–item interactions and typed graph paths, then learns which nodes and edges to prune.",
+      points: [
+        "BHGCL learns user intents from interactions and aligns them with patterns from typed paths in a heterogeneous graph. An information bottleneck learns which nodes and edges to prune to limit the spread of noise.",
+        "On Yelp with 30% random noise, BHGCL achieved 0.0526 NDCG@10, compared with 0.0393 for the same model without the information bottleneck.",
+      ],
+    },
   },
   {
     id: "sang-masked-2025",
@@ -586,13 +614,26 @@ export const publications: Publication[] = [
   {
     id: "sang-context-dependent-2021",
     title: "Context-Dependent Propagating-Based Video Recommendation in Multimodal Heterogeneous Information Networks",
-    authors: ["Lei Sang", "Min Xu", "Shengsheng Qian", "Matt Martin", "Peter Li", "Xindong Wu"],
+    authors: ["Lei Sang", "Min Xu*", "Shengsheng Qian", "Matt Martin", "Peter Li", "Xindong Wu"],
     venue: "IEEE Transactions on Multimedia",
     year: 2021,
     tags: ["Recommendation", "NLP"],
   
     pdfUrl: "/papers/Context-Dependent_Propagating-Based_Video_Recommendation_in_Multimodal_Heterogeneous_Information_Networks.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/9136871/",
+    highlight: {
+      order: 6,
+      topic: "Multimodal video recommendation",
+      venue: "IEEE TMM",
+      figure: "/images/research/video-propagation.webp",
+      width: 1800,
+      height: 977,
+      figureAlt: "CDPRec connects videos through typed graph walks, propagates visual and textual features, and models each user’s viewing sequence.",
+      points: [
+        "CDPRec connects videos through shared viewers, social ties, tags, and categories. It propagates visual and textual features along these connections and uses a recurrent network to model a user’s viewing history.",
+        "On the YouTube dataset used in the paper, CDPRec reached an AUC of 0.8615. HERec, the strongest external baseline in that comparison, reached 0.8174.",
+      ],
+    },
   },
   {
     id: "sang-multi-modal-2019",

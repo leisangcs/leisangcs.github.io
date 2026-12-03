@@ -141,7 +141,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-background text-foreground font-sans text-[15px] leading-snug">
-      <header className="border-b border-border bg-background sm:sticky sm:top-0 sm:z-20">
+      <header className="border-b border-border bg-[#f1f5f9] sm:sticky sm:top-0 sm:z-20 dark:bg-slate-900">
         <nav aria-label="Page sections" className="container flex flex-wrap items-center gap-x-4 sm:gap-x-7">
           {sections.map(({ id, label }) => (
             <a

@@ -219,9 +219,19 @@ export default function Home() {
               </p>
             </section>
 
-            <p id="opening-position" lang="en" className="scroll-mt-4 sm:scroll-mt-16 leading-relaxed text-red-700 dark:text-red-400">
-              <strong>【Opening Position】</strong>I am looking forward Ph.D. students for <em>LLM-based recommendation</em>. I am looking forward self-motivated students to join us. If you are interested in my research, feel free to contact me.
-            </p>
+            <section
+              id="opening-position"
+              lang="en"
+              aria-labelledby="opening-position-heading"
+              className="scroll-mt-4 space-y-2 border border-red-200 border-l-4 border-l-red-700 bg-red-50 px-4 py-4 text-red-800 sm:scroll-mt-16 sm:px-5 dark:border-red-900 dark:border-l-red-400 dark:bg-red-950 dark:text-red-200"
+            >
+              <h2 id="opening-position-heading" className="text-xl font-bold leading-tight sm:text-[22px]">
+                【Opening Position】
+              </h2>
+              <p className="leading-relaxed">
+                I am looking forward Ph.D. students for <em>LLM-based recommendation</em>. I am looking forward self-motivated students to join us. If you are interested in my research, feel free to contact me.
+              </p>
+            </section>
 
             {/* Research Interests */}
             <section id="research-interests" className="scroll-mt-4 sm:scroll-mt-16 space-y-2">

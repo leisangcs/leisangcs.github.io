@@ -157,8 +157,10 @@ export default function Home() {
       <div className="container mx-auto py-8 lg:py-12">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[15rem_minmax(0,1fr)]">
 
-          {/* Left Sidebar - Compact */}
-          <aside className="space-y-4">
+          {/* Desktop offset includes the navigation row, its border, and the grid's top padding. */}
+          <aside
+            className="space-y-4 lg:[--profile-top:calc(2.75rem+1px+3rem)] lg:sticky lg:top-[var(--profile-top)] lg:self-start lg:max-h-[calc(100dvh-var(--profile-top)-1rem)] lg:overflow-y-auto"
+          >
             <div className="w-56 max-w-full border border-border shadow-sm lg:w-60">
               <img
                 src={profile.avatar}

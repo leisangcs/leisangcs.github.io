@@ -169,11 +169,8 @@ export default function Home() {
 
             <div className="space-y-1">
               <h1 className="text-2xl font-bold text-foreground">
-                {profile.name}
+                {profile.name}<span lang="zh-CN">（{profile.chineseName}）</span>
               </h1>
-              <p className="text-base text-muted-foreground">
-                {profile.chineseName}
-              </p>
               <p className="text-sm font-medium pt-1">
                 {profile.title}
               </p>

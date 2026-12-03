@@ -59,7 +59,8 @@ export const profile: Profile = {
   researchInterests: [
     "Data Mining",
     "Recommender Systems",
-    "Graph Neural Networks"
+    "Trustworthy AI",
+    "Personalized LLM"
   ]
 };
 

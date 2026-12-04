@@ -69,7 +69,7 @@ export const profile: Profile = {
     { text: "吴信东", href: xindongWuHomepage },
     "教授。长期从事数据挖掘、推荐系统、图数据分析等方向的研究。近年来在国际期刊和会议发表多篇论文，主持国家自然科学基金面上项目1项、青年基金项目1项和安徽省自然科学基金项目1项，并参加多项国内外基金项目。近年来在国际高水平期刊和会议（如 IEEE TKDE、ACM TOIS、SIGIR、KDD、WWW 等）发表论文20余篇，并担任 IEEE TKDE、ACM TOIS、TMM、TNNLS、KDD、AAAI 等期刊或会议的审稿人。担任中国中文信息学会社会媒体处理专业委员会委员。作为骨干成员，参与澳大利亚 INTERACT Technology 公司的医疗健康资讯推荐工作，以及专知平台（www.zhuanzhi.ai）的推荐算法研究及系统开发工作。曾凭《在线教育视频智能分析与推荐系统》获第十四届“春晖杯”中国留学人员创新创业大赛奖。与张以文教授共同指导的安徽大学 DISCO.AHU 团队在 WWW 2025 多模态信息检索挑战赛中获多模态点击率预测赛道全球第二名。",
   ],
-  avatar: "/images/lei-sang-portrait-2fb25a2b.webp",
+  avatar: "/images/lei-sang-portrait-4be863bd.webp",
   researchInterests: [
     "Data Mining",
     "Recommender Systems",

@@ -165,8 +165,8 @@ export default function Home() {
               <img
                 src={profile.avatar}
                 alt={profile.name}
-                width={768}
-                height={1024}
+                width={799}
+                height={1071}
                 className="block h-auto w-full object-contain"
               />
             </div>

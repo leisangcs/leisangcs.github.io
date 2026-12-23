@@ -45,7 +45,6 @@ export default function HighlightedResearch() {
                   {highlight.points.map(point => <li key={point}>{point}</li>)}
                 </ul>
                 <div className="flex flex-wrap gap-x-4 text-sm font-medium">
-                  {paper.pdfUrl && <a href={paper.pdfUrl} target="_blank" rel="noreferrer">PDF</a>}
                   {paper.codeUrl && <a href={paper.codeUrl} target="_blank" rel="noreferrer">Code</a>}
                 </div>
               </div>

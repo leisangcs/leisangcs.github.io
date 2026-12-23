@@ -51,38 +51,8 @@ export default function Home() {
 
   const renderPub = (pub: (typeof publications)[number]) => (
     <div key={pub.id} className="flex items-start gap-3 rounded-md bg-muted/60 hover:bg-muted/90 transition-colors px-2 py-1 -mx-2">
-      {/* 左侧：PDF图标 + paper/code 链接，纵向排列 */}
+      {/* 左侧：paper/code 链接，纵向排列 */}
       <div className="flex flex-col items-center gap-1 shrink-0 pt-0.5" style={{ minWidth: '42px' }}>
-        {/* PDF 图标 */}
-        {pub.pdfUrl ? (
-          <a
-            href={pub.pdfUrl}
-            target="_blank"
-            rel="noreferrer"
-            title="Download PDF"
-            className="group flex flex-col items-center"
-          >
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 30" className="w-7 h-8 group-hover:opacity-80 transition-opacity">
-              <rect x="1" y="1" width="22" height="28" rx="2" fill="#fff" stroke="#dc2626" strokeWidth="1.5"/>
-              <rect x="1" y="1" width="22" height="10" rx="2" fill="#dc2626"/>
-              <text x="12" y="8.5" textAnchor="middle" fill="#fff" fontSize="6" fontWeight="bold" fontFamily="Arial, sans-serif">PDF</text>
-              <line x1="5" y1="16" x2="19" y2="16" stroke="#ccc" strokeWidth="1"/>
-              <line x1="5" y1="19" x2="19" y2="19" stroke="#ccc" strokeWidth="1"/>
-              <line x1="5" y1="22" x2="14" y2="22" stroke="#ccc" strokeWidth="1"/>
-            </svg>
-          </a>
-        ) : (
-          <div className="w-7 h-8 opacity-30">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 30" className="w-7 h-8">
-              <rect x="1" y="1" width="22" height="28" rx="2" fill="#fff" stroke="#999" strokeWidth="1.5"/>
-              <rect x="1" y="1" width="22" height="10" rx="2" fill="#999"/>
-              <text x="12" y="8.5" textAnchor="middle" fill="#fff" fontSize="6" fontWeight="bold" fontFamily="Arial, sans-serif">PDF</text>
-              <line x1="5" y1="16" x2="19" y2="16" stroke="#ccc" strokeWidth="1"/>
-              <line x1="5" y1="19" x2="19" y2="19" stroke="#ccc" strokeWidth="1"/>
-              <line x1="5" y1="22" x2="14" y2="22" stroke="#ccc" strokeWidth="1"/>
-            </svg>
-          </div>
-        )}
         {/* paper 链接 */}
         {pub.officialUrl && (
           <a
@@ -242,7 +212,7 @@ export default function Home() {
               <h2 className="text-lg font-bold border-b border-border pb-1 mb-3 uppercase tracking-wide">Research Interests</h2>
               <div className="flex flex-wrap gap-2">
                 {profile.researchInterests.map((interest, i) => (
-                  <span key={interest} className="text-foreground/90">
+                  <span key={i} className="text-foreground/90">
                     {interest}{i < profile.researchInterests.length - 1 ? " • " : ""}
                   </span>
                 ))}

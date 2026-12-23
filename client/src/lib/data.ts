@@ -512,7 +512,7 @@ export const publications: Publication[] = [
   {
     id: "wang-federated-2024",
     title: "Federated Prototype-based Contrastive Learning for Privacy-Preserving Cross-domain Recommendation",
-    authors: ["Li Wang", "Quangui Zhang", "Qiang Wu", "Min Xu"],
+    authors: ["Li Wang", "Quangui Zhang", "Lei Sang", "Qiang Wu", "Min Xu"],
     venue: "arXiv preprint",
     year: 2024,
     tags: ["Recommendation"],
@@ -521,7 +521,7 @@ export const publications: Publication[] = [
   {
     id: "li-ensemble-2024",
     title: "Ensemble Learning via Knowledge Transfer for CTR Prediction",
-    authors: ["Honghao Li", "Yiwen Zhang", "Lei Sang"],
+    authors: ["Honghao Li", "Yiwen Zhang", "Yi Zhang", "Lei Sang"],
     venue: "arXiv preprint",
     year: 2024,
     tags: ["CTR Prediction"],

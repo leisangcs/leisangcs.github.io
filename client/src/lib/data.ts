@@ -297,7 +297,7 @@ export const publications: Publication[] = [
   {
     id: "zhang-unveiling-2025",
     title: "Unveiling Contrastive Learning's Capability of Neighborhood Aggregation for Collaborative Filtering",
-    authors: ["Yu Zhang", "Yiwen Zhang", "Lei Sang", "Yun Yang"],
+    authors: ["Yu Zhang", "Yiwen Zhang", "Yi Zhang", "Lei Sang", "Yun Yang"],
     venue: "Proceedings of the International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
     year: 2025,
     tags: ["Recommendation", "SIGIR"],
@@ -412,7 +412,7 @@ export const publications: Publication[] = [
     authors: ["Lei Sang", "Haiyan Zhang", "Yu Wang", "Yiwen Zhang"],
     venue: "IEEE Transactions on Consumer Electronics",
     year: 2025,
-    tags: ["Recommendation"],
+    tags: ["Recommendation", "Graph Learning"],
   
     officialUrl: "https://ieeexplore.ieee.org/document/11005410/",
   },

@@ -51,19 +51,8 @@ export default function Home() {
 
   const renderPub = (pub: (typeof publications)[number]) => (
     <div key={pub.id} className="flex items-start gap-3 rounded-md bg-muted/60 hover:bg-muted/90 transition-colors px-2 py-1 -mx-2">
-      {/* 左侧：paper/code 链接，纵向排列 */}
+      {/* 左侧：code 链接 */}
       <div className="flex flex-col items-center gap-1 shrink-0 pt-0.5" style={{ minWidth: '42px' }}>
-        {/* paper 链接 */}
-        {pub.officialUrl && (
-          <a
-            href={pub.officialUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="text-[11px] text-blue-600 hover:text-blue-800 hover:underline font-medium leading-none"
-          >
-            link
-          </a>
-        )}
         {/* code 链接 */}
         {pub.codeUrl && (
           <a

@@ -9,7 +9,6 @@ export interface Publication {
   citations?: number;
   tags?: string[];
   officialUrl?: string;
-  codeUrl?: string;
   highlight?: {
     order: number;
     topic: string;
@@ -86,7 +85,6 @@ export const publications: Publication[] = [
     year: 2026,
     tags: ["Recommendation", "TKDE"],
     officialUrl: "https://doi.org/10.1109/TKDE.2026.3740311",
-    codeUrl: "https://github.com/Alpacanm/PACL-CDR",
     highlight: {
       order: 1,
       topic: "Popularity bias in cross-domain recommendation",
@@ -226,7 +224,6 @@ export const publications: Publication[] = [
     tags: ["Recommendation", "Graph Learning", "TKDE"],
   
     officialUrl: "https://ieeexplore.ieee.org/document/10857594/",
-    codeUrl: "https://github.com/wangyu0627/IHGCL",
     highlight: {
       order: 5,
       topic: "Intent modeling on heterogeneous graphs",
@@ -250,7 +247,6 @@ export const publications: Publication[] = [
     tags: ["Graph Learning", "TOIS", "CTR Prediction"],
   
     officialUrl: "https://dl.acm.org/doi/10.1145/3681785",
-    codeUrl: "https://github.com/salmon1802/AdaGIN",
     highlight: {
       order: 3,
       topic: "Feature interactions for click-through rate prediction",
@@ -284,7 +280,6 @@ export const publications: Publication[] = [
     tags: ["Recommendation", "NLP", "SIGIR"],
   
     officialUrl: "https://dl.acm.org/doi/10.1145/3726302.3730011",
-    codeUrl: "https://github.com/wangyu0627/IRLLRec",
     highlight: {
       order: 2,
       topic: "Learning intent from language and interactions",
@@ -302,7 +297,7 @@ export const publications: Publication[] = [
   {
     id: "zhang-unveiling-2025",
     title: "Unveiling Contrastive Learning's Capability of Neighborhood Aggregation for Collaborative Filtering",
-    authors: ["Yu Zhang", "Yiwen Zhang", "Yi Zhang", "Lei Sang", "Yun Yang"],
+    authors: ["Yu Zhang", "Yiwen Zhang", "Lei Sang", "Yun Yang"],
     venue: "Proceedings of the International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
     year: 2025,
     tags: ["Recommendation", "SIGIR"],
@@ -347,7 +342,6 @@ export const publications: Publication[] = [
     tags: ["Security/Robustness", "Recommendation", "Graph Learning", "TOIS"],
   
     officialUrl: "https://dl.acm.org/doi/10.1145/3750725",
-    codeUrl: "https://github.com/DuellingSword/BHGCL",
     highlight: {
       order: 4,
       topic: "Robust recommendation on noisy heterogeneous graphs",
@@ -418,7 +412,7 @@ export const publications: Publication[] = [
     authors: ["Lei Sang", "Haiyan Zhang", "Yu Wang", "Yiwen Zhang"],
     venue: "IEEE Transactions on Consumer Electronics",
     year: 2025,
-    tags: ["Recommendation", "Graph Learning"],
+    tags: ["Recommendation"],
   
     officialUrl: "https://ieeexplore.ieee.org/document/11005410/",
   },

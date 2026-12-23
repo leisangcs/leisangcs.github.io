@@ -8,7 +8,6 @@ export interface Publication {
   year: number;
   citations?: number;
   tags?: string[];
-  pdfUrl?: string;
   officialUrl?: string;
   codeUrl?: string;
   highlight?: {
@@ -86,7 +85,6 @@ export const publications: Publication[] = [
     venue: "IEEE Transactions on Knowledge and Data Engineering",
     year: 2026,
     tags: ["Recommendation", "TKDE"],
-    pdfUrl: "/papers/PACL-CDR_Popularity-Adaptive_Contrastive_Learning_for_Cross-Domain_Recommendation.pdf",
     officialUrl: "https://doi.org/10.1109/TKDE.2026.3740311",
     codeUrl: "https://github.com/Alpacanm/PACL-CDR",
     highlight: {
@@ -110,7 +108,6 @@ export const publications: Publication[] = [
     venue: "arXiv preprint",
     year: 2026,
     tags: ["Recommendation", "NLP"],
-    pdfUrl: "/papers/Bezier-Guided_Adaptive_Flow_for_Cross-domain_Sequential_Recommendation.pdf",
     officialUrl: "https://arxiv.org/abs/2610.30825",
   },
     {
@@ -120,7 +117,6 @@ export const publications: Publication[] = [
     venue: "Proceedings of the International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
     year: 2026,
     tags: ["Recommendation", "NLP"],
-    pdfUrl: "/papers/From_Clues_to_Generation_Language-Guided_Conditional_Diffusion_for_Cross-Domain_Recommendation.pdf",
     officialUrl: "https://arxiv.org/abs/2604.05365",
   },
 
@@ -131,7 +127,6 @@ export const publications: Publication[] = [
     venue: "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
     year: 2026,
     tags: ["Recommendation", "Graph Learning"],
-    pdfUrl: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11577188",
     officialUrl: "https://ieeexplore.ieee.org/document/11577188",
   },
 
@@ -142,7 +137,6 @@ export const publications: Publication[] = [
     venue: "IEEE Transactions on Computational Social Systems",
     year: 2026,
     tags: ["CTR Prediction"],
-    pdfUrl: "/papers/Optimizing_Feature_Interaction_via_Information_Bottleneck_for_CTR_Prediction.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/11303955/",
   },
 
@@ -153,7 +147,6 @@ export const publications: Publication[] = [
     venue: "ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)",
     year: 2026,
     tags: ["CTR Prediction", "KDD"],
-    pdfUrl: "/papers/FCN_Fusing_Exponential_and_Linear_Cross_Network_for_Click-Through_Rate_Predictio.pdf",
     officialUrl: "https://arxiv.org/abs/2407.13349",
   },
 
@@ -165,7 +158,6 @@ export const publications: Publication[] = [
     year: 2026,
     tags: ["Recommendation", "AAAI"],
   
-    pdfUrl: "/papers/CAFU_Constrained_Alignment_and_Filtered_Uniformity_for_Denoising_Recommendation.pdf",
     officialUrl: "https://arxiv.org/abs/2509.25275",
   },
   {
@@ -176,7 +168,6 @@ export const publications: Publication[] = [
     year: 2026,
     tags: ["Recommendation", "Graph Learning", "AAAI"],
   
-    pdfUrl: "/papers/Revisiting_Contrastive_Learning_in_Collaborative_Filtering_via_Parallel_Graph_Filters.pdf",
     officialUrl: "https://arxiv.org/abs/2504.04443",
   },
 
@@ -187,7 +178,6 @@ export const publications: Publication[] = [
     venue: "Pattern Recognition",
     year: 2026,
   
-    pdfUrl: "/papers/Unsupervised_Heterogeneous_Group_Streaming_Feature_Selection.pdf",
     officialUrl: "https://www.sciencedirect.com/science/article/abs/pii/S0031320325009410",
   },
   {
@@ -198,7 +188,6 @@ export const publications: Publication[] = [
     year: 2026,
     tags: ["Recommendation"],
   
-    pdfUrl: "/papers/Heterogeneous_Adaptive_Preference_Learning_for_Recommendation.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3656480",
   },
   {
@@ -208,7 +197,6 @@ export const publications: Publication[] = [
     venue: "Findings of the Association for Computational Linguistics: ACL 2026",
     year: 2026,
     tags: ["Recommendation", "NLP"],
-    pdfUrl: "https://aclanthology.org/2026.findings-acl.645.pdf",
     officialUrl: "https://aclanthology.org/2026.findings-acl.645/",
   },
   {
@@ -218,7 +206,6 @@ export const publications: Publication[] = [
     venue: "Annual Meeting of the Association for Computational Linguistics (ACL)",
     year: 2026,
     tags: ["NLP"],
-    pdfUrl: "/papers/TalkLoRA_Communication-Aware_Mixture_of_Low-Rank_Adaptation_for_Large_Language_Models.pdf",
     officialUrl: "https://aclanthology.org/2026.acl-long.840/",
   },
   {
@@ -228,7 +215,6 @@ export const publications: Publication[] = [
     venue: "IEEE Transactions on Artificial Intelligence",
     year: 2026,
     tags: ["Security/Robustness", "NLP"],
-    pdfUrl: "/papers/Robustness_of_Prompting_Enhancing_Robustness_of_Large_Language_Models_Against_Pr.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/11535755",
   },
   {
@@ -239,7 +225,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Recommendation", "Graph Learning", "TKDE"],
   
-    pdfUrl: "/papers/Intent-Guided_Heterogeneous_Graph_Contrastive_Learning_for_Recommendation.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/10857594/",
     codeUrl: "https://github.com/wangyu0627/IHGCL",
     highlight: {
@@ -264,7 +249,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Graph Learning", "TOIS", "CTR Prediction"],
   
-    pdfUrl: "/papers/AdaGIN_Adaptive_Graph_Interaction_Network_for_Click-Through_Rate_Prediction.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3681785",
     codeUrl: "https://github.com/salmon1802/AdaGIN",
     highlight: {
@@ -289,7 +273,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["KDD", "CTR Prediction"],
   
-    pdfUrl: "/papers/Revisiting_Feature_Interactions_from_the_Perspective_of_Quadratic_Neural_Networks_for_Click-Through_Rate_Prediction.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3711896.3737106",
   },
   {
@@ -300,7 +283,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Recommendation", "NLP", "SIGIR"],
   
-    pdfUrl: "/papers/Intent_Representation_Learning_with_Large_Language_Model_for_Recommendation.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3726302.3730011",
     codeUrl: "https://github.com/wangyu0627/IRLLRec",
     highlight: {
@@ -325,7 +307,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Recommendation", "SIGIR"],
   
-    pdfUrl: "/papers/Unveiling_Contrastive_Learnings_Capability_of_Neighborhood_Aggregation_for_Collaborative_Filtering.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3726302.3730111",
   },
   {
@@ -335,7 +316,6 @@ export const publications: Publication[] = [
     venue: "ACM Transactions on Information Systems",
     year: 2025,
     tags: ["TOIS", "CTR Prediction"],
-    pdfUrl: "/papers/CETN_Contrast-Enhanced_Through_Network_for_Click-Through_Rate_Prediction.pdf",
     officialUrl: "https://arxiv.org/abs/2312.09715",
   },
   {
@@ -346,7 +326,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Recommendation", "Graph Learning", "TOIS"],
   
-    pdfUrl: "/papers/Simplify_to_the_Limit_Embedding-Less_Graph_Collaborative_Filtering_for_Recommender_Systems.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3701230",
   },
   {
@@ -357,7 +336,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Recommendation", "Graph Learning", "TOIS"],
   
-    pdfUrl: "/papers/Denoising_Heterogeneous_Graph_Pre-training_Framework_for_Recommendation.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3706632",
   },
   {
@@ -368,7 +346,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Security/Robustness", "Recommendation", "Graph Learning", "TOIS"],
   
-    pdfUrl: "/papers/Bottlenecked_Heterogeneous_Graph_Contrastive_Learning_for_Robust_Recommendation.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3750725",
     codeUrl: "https://github.com/DuellingSword/BHGCL",
     highlight: {
@@ -393,7 +370,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Security/Robustness", "Recommendation", "Graph Learning"],
   
-    pdfUrl: "/papers/Masked_Heterogeneous_Graph_Attention_Network_for_Robust_Recommendation.pdf",
     officialUrl: "https://www.sciencedirect.com/science/article/pii/S156849462500907X",
   },
   {
@@ -404,7 +380,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Recommendation"],
   
-    pdfUrl: "/papers/Towards_Similar_Alignment_and_Unique_Uniformity_in_Collaborative_Filtering.pdf",
     officialUrl: "https://www.sciencedirect.com/science/article/pii/S0957417424022139",
   },
   {
@@ -415,7 +390,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Recommendation", "Graph Learning"],
   
-    pdfUrl: "/papers/Bi-Directional_Transfer_Graph_Contrastive_Learning_for_Social_Recommendation.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/10496254/",
   },
   {
@@ -426,7 +400,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Graph Learning"],
   
-    pdfUrl: "/papers/Generative-Contrastive_Heterogeneous_Graph_Neural_Network.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/11003807/",
   },
   {
@@ -437,7 +410,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Recommendation"],
   
-    pdfUrl: "/papers/Revisiting_Alignment_and_Uniformity_for_Recommendation_via_Discrimination_and_Reliable_Assessment.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/10833758/",
   },
   {
@@ -448,7 +420,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Recommendation", "Graph Learning"],
   
-    pdfUrl: "/papers/Simple_Yet_Effective_Heterogeneous_Graph_Contrastive_Learning_for_Recommendation.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/11005410/",
   },
   {
@@ -459,7 +430,6 @@ export const publications: Publication[] = [
     year: 2025,
     tags: ["Recommendation"],
   
-    pdfUrl: "/papers/Dual-Domain_Collaborative_Denoising_for_Social_Recommendation.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/10856264/",
   },
   
@@ -470,7 +440,6 @@ export const publications: Publication[] = [
     venue: "arXiv preprint",
     year: 2025,
     tags: ["CTR Prediction"],
-    pdfUrl: "/papers/Quadratic_Interest_Network_for_Multimodal_Click-Through_Rate_Prediction.pdf",
     officialUrl: "https://arxiv.org/abs/2504.17699",
   },
     {
@@ -480,7 +449,6 @@ export const publications: Publication[] = [
     venue: "IEEE International Conference on Web Services (ICWS)",
     year: 2025,
     tags: ["Service Recommendation"],
-    pdfUrl: "/papers/Quality_of_Service_Prediction_via_Large_Language_Models.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/11169703",
   },
   {
@@ -490,7 +458,6 @@ export const publications: Publication[] = [
     venue: "Tsinghua Science and Technology",
     year: 2025,
     tags: ["Recommendation", "Graph Learning"],
-    pdfUrl: "/papers/Graph_Structure_Learning_for_Robust_Recommendation.pdf",
     officialUrl: "https://www.sciopen.com/article/10.26599/TST.2024.9010048",
   },
   {
@@ -500,7 +467,6 @@ export const publications: Publication[] = [
     venue: "IEEE Transactions on Computational Social Systems",
     year: 2025,
     tags: ["Recommendation", "Graph Learning"],
-    pdfUrl: "/papers/Heterogeneous_Neighborhood-Enhanced_Graph_Contrastive_Learning_for_Recommendation.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/11120860/",
   },
   {
@@ -511,7 +477,6 @@ export const publications: Publication[] = [
     year: 2024,
     tags: ["Recommendation"],
   
-    pdfUrl: "/papers/Multi-View_Denoising_Contrastive_Learning_for_Bundle_Recommendation.pdf",
     officialUrl: "https://link.springer.com/article/10.1007/s10489-024-05825-z",
   },
   {
@@ -522,7 +487,6 @@ export const publications: Publication[] = [
     year: 2024,
     tags: ["Recommendation"],
   
-    pdfUrl: "/papers/A_Privacy-Preserving_Framework_with_Multi-Modal_Data_for_Cross-Domain_Recommendation.pdf",
     officialUrl: "https://www.sciencedirect.com/science/article/pii/S0950705124011638",
   },
   {
@@ -533,7 +497,6 @@ export const publications: Publication[] = [
     year: 2024,
     tags: ["CTR Prediction"],
   
-    pdfUrl: "/papers/SimCEN_Simple_Contrast-Enhanced_Network_for_CTR_Prediction.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3664647.3681203",
   },
   {
@@ -544,27 +507,24 @@ export const publications: Publication[] = [
     year: 2024,
     tags: ["Recommendation", "Graph Learning", "SIGIR"],
   
-    pdfUrl: "/papers/Exploring_the_Individuality_and_Collectivity_of_Intents_behind_Interactions_for_Graph_Collaborative_Filtering.pdf",
     officialUrl: "https://dl.acm.org/doi/10.1145/3626772.3657738",
   },
   {
     id: "wang-federated-2024",
     title: "Federated Prototype-based Contrastive Learning for Privacy-Preserving Cross-domain Recommendation",
-    authors: ["Li Wang", "Quangui Zhang", "Lei Sang", "Qiang Wu", "Min Xu"],
+    authors: ["Li Wang", "Quangui Zhang", "Qiang Wu", "Min Xu"],
     venue: "arXiv preprint",
     year: 2024,
     tags: ["Recommendation"],
-    pdfUrl: "/papers/Federated_Prototype-based_Contrastive_Learning_for_Privacy-Preserving_Cross-doma.pdf",
     officialUrl: "https://arxiv.org/abs/2409.03294",
   },
   {
     id: "li-ensemble-2024",
     title: "Ensemble Learning via Knowledge Transfer for CTR Prediction",
-    authors: ["Honghao Li", "Yiwen Zhang", "Yi Zhang", "Lei Sang"],
+    authors: ["Honghao Li", "Yiwen Zhang", "Lei Sang"],
     venue: "arXiv preprint",
     year: 2024,
     tags: ["CTR Prediction"],
-    pdfUrl: "/papers/Ensemble_Learning_via_Knowledge_Transfer_for_CTR_Prediction.pdf",
     officialUrl: "https://arxiv.org/abs/2411.16122",
   },
   {
@@ -575,7 +535,6 @@ export const publications: Publication[] = [
     year: 2023,
     tags: ["Security/Robustness", "Recommendation", "Graph Learning"],
   
-    pdfUrl: "/papers/Adversarial_Heterogeneous_Graph_Neural_Network_for_Robust_Recommendation.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/10124876/",
   },
   {
@@ -586,7 +545,6 @@ export const publications: Publication[] = [
     year: 2021,
     tags: ["Recommendation", "Graph Learning"],
   
-    pdfUrl: "/papers/Knowledge_Graph_Enhanced_Neural_Collaborative_Recommendation.pdf",
     officialUrl: "https://www.sciencedirect.com/science/article/pii/S0957417420307685",
   },
   {
@@ -597,7 +555,6 @@ export const publications: Publication[] = [
     year: 2021,
     tags: ["Recommendation", "Graph Learning"],
   
-    pdfUrl: "/papers/Knowledge_Graph_Enhanced_Neural_Collaborative_Filtering_with_Residual_Recurrent_Network.pdf",
     officialUrl: "https://www.sciencedirect.com/science/article/pii/S0925231221004276",
   },
   {
@@ -608,7 +565,6 @@ export const publications: Publication[] = [
     year: 2021,
     tags: ["Graph Learning"],
   
-    pdfUrl: "/papers/Noise_Augmented_Double-Stream_Graph_Convolutional_Networks_for_Image_Captioning.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/9252928/",
   },
   {
@@ -619,7 +575,6 @@ export const publications: Publication[] = [
     year: 2021,
     tags: ["Recommendation", "NLP"],
   
-    pdfUrl: "/papers/Context-Dependent_Propagating-Based_Video_Recommendation_in_Multimodal_Heterogeneous_Information_Networks.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/9136871/",
     highlight: {
       order: 6,
@@ -642,7 +597,6 @@ export const publications: Publication[] = [
     venue: "Neurocomputing",
     year: 2019,
   
-    pdfUrl: "/papers/Multi-Modal_Multi-View_Bayesian_Semantic_Embedding_for_Community_Question_Answering.pdf",
     officialUrl: "https://www.sciencedirect.com/science/article/pii/S0925231218315297",
   },
   {
@@ -653,7 +607,6 @@ export const publications: Publication[] = [
     year: 2019,
 
   
-    pdfUrl: "/papers/AAANE_Attention-Based_Adversarial_Autoencoder_for_Multi-scale_Network_Embedding.pdf",
     officialUrl: "https://link.springer.com/chapter/10.1007/978-3-030-16142-2_1",
   },
 
@@ -665,7 +618,6 @@ export const publications: Publication[] = [
     year: 2016,
     tags: ["NLP"],
   
-    pdfUrl: "/papers/WEFEST_Word_Embedding_Feature_Extension_for_Short_Text_Classification.pdf",
     officialUrl: "https://ieeexplore.ieee.org/document/7836732/",
   },
 

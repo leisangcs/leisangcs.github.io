@@ -44,9 +44,6 @@ export default function HighlightedResearch() {
                 <ul className="list-disc space-y-1 pl-5 leading-snug">
                   {highlight.points.map(point => <li key={point}>{point}</li>)}
                 </ul>
-                <div className="flex flex-wrap gap-x-4 text-sm font-medium">
-                  {paper.codeUrl && <a href={paper.codeUrl} target="_blank" rel="noreferrer">Code</a>}
-                </div>
               </div>
             </div>
           </article>

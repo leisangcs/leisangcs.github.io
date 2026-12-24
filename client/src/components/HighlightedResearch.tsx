@@ -1,6 +1,7 @@
 import { publications } from "@/lib/data";
 
 const highlightedPapers = publications
+  .filter(paper => paper.id !== "sang-context-dependent-2021")
   .flatMap(paper => paper.highlight ? [{ paper, highlight: paper.highlight }] : [])
   .sort((a, b) => a.highlight.order - b.highlight.order);
 

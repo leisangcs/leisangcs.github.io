@@ -184,7 +184,7 @@ export default function Home() {
             {/* Research Interests */}
             <section id="research-interests" className="scroll-mt-4 sm:scroll-mt-16 space-y-2">
               <h2 className="text-lg font-bold border-b border-border pb-1 mb-3 uppercase tracking-wide">Research Interests</h2>
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="flex flex-wrap gap-2">
                 {profile.researchInterests.map((interest, i) => (
                   <span key={i} className="text-foreground/90">
                     {interest}{i < profile.researchInterests.length - 1 ? " • " : ""}

@@ -18,7 +18,7 @@ const sections = [
   { id: "research-interests", label: "Research Interests" },
   { id: "funding", label: "Funding" },
   { id: "highlighted-research", label: "Highlighted Research" },
-  { id: "publications", label: "Publications" },
+  { id: "publications", label: "Recent Publications" },
 ];
 
 export default function Home() {
@@ -184,7 +184,7 @@ export default function Home() {
             {/* Research Interests */}
             <section id="research-interests" className="scroll-mt-4 sm:scroll-mt-16 space-y-2">
               <h2 className="text-lg font-bold border-b border-border pb-1 mb-3 uppercase tracking-wide">Research Interests</h2>
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap items-center gap-2">
                 {profile.researchInterests.map((interest, i) => (
                   <span key={i} className="text-foreground/90">
                     {interest}{i < profile.researchInterests.length - 1 ? " • " : ""}
@@ -212,9 +212,9 @@ export default function Home() {
 
             <HighlightedResearch />
 
-            {/* Publications */}
+            {/* Recent Publications */}
             <section id="publications" className="scroll-mt-4 sm:scroll-mt-16 space-y-4">
-              <h2 className="text-lg font-bold border-b border-border pb-1 mb-3 uppercase tracking-wide">Publications</h2>
+              <h2 className="text-lg font-bold border-b border-border pb-1 mb-3 uppercase tracking-wide">Recent Publications</h2>
 
               <div className="space-y-6">
                 {/* 2024 年及之后：按年份分组 */}
